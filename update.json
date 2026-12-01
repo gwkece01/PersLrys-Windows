@@ -1,8 +1,8 @@
-﻿{
-  "versionName": "4.3.6",
-  "versionCode": 436,
-  "tagName": "v4.3.6",
-  "releaseDate": "2026-11-25",
-  "description": "- Aplikasi Windows Native Desktop (Embedded WebView2) — tanpa tampilan browser & bebas pop-up Translate\n- Mode Fullscreen Native penuh (F11 / tombol Fullscreen) tanpa menampilkan Taskbar Windows maupun notifikasi browser\n- Rightbar dioptimalkan ukurannya (264px) dengan cover persegi proporsional dan tombol Hide/Show Rightbar\n- Lirik musik tidak lagi otomatis tampil saat memutar lagu; kini tersedia tombol Lirik khusus di Downbar & Rightbar\n- Menu \"Saya\" dipindahkan ke pojok kanan atas sejajar dengan Recap dan Pengaturan\n- Animasi Leftbar halus mengikuti arah kursor mouse (60–144 FPS), hanya preview animasi saat hover dan kembali ke menu aktif saat kursor menjauh tanpa klik",
-  "downloadUrl": "https://github.com/gwkece01/PersLrys-Windows/releases/download/v4.3.6/PersLrys-Windows-v4.3.6.exe"
+{
+  "versionName": "4.3.7",
+  "versionCode": 437,
+  "tagName": "v4.3.7",
+  "releaseDate": "2026-12-01",
+  "description": "- Login Akun Google OAuth 2.0 resmi 1-klik via server Cloudflare PersLrys (membuka halaman resmi Google di browser tanpa ketik password di aplikasi)\n- Foto profil Google asli & status akun tersinkronisasi otomatis ke halaman Saya\n- Seluruh data akun terhubung langsung ke server Cloudflare pribadi PersLrys milik Elbemper",
+  "downloadUrl": "https://github.com/gwkece01/PersLrys-Windows/releases/download/v4.3.7/PersLrys-Windows-v4.3.7.exe"
 }
