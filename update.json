@@ -1,8 +1,8 @@
 {
-  "versionName": "4.3.8",
-  "versionCode": 438,
-  "tagName": "v4.3.8",
-  "releaseDate": "2026-12-01",
-  "description": "- Perbaikan bug teks dan bug icon di halaman Dev (icon profil Dev Elbemper serta logo asli YouTube & TikTok)\n- Optimasi animasi pembuka aplikasi agar lebih halus dengan akselerasi GPU",
-  "downloadUrl": "https://github.com/gwkece01/PersLrys-Windows/releases/download/v4.3.8/PersLrys-Windows-v4.3.8.exe"
+  "versionName": "4.3.9",
+  "versionCode": 439,
+  "tagName": "v4.3.9",
+  "releaseDate": "2026-12-02",
+  "description": "- Perbaikan total musik Windows: sekarang streaming audio durasi penuh dari YouTube Music (bukan lagi pratinjau 30 detik) dengan dukungan lompat durasi (seek) instan\n- Katalog musik Windows diperluas drastis seperti versi Android: multi-kategori (Mix Lagu, Populer di Indonesia, Top Global & Barat, Galau & Akustik, Santai & R&B Chill), 10 Filter Mood/Genre, pencarian jutaan lagu YouTube Music, dan antrean Auto-Radio otomatis\n- Fitur Auto-Update langsung di dalam aplikasi: mulai v4.3.9 ke atas, pembaruan cukup 1 klik dengan progress bar langsung di software — otomatis mengunduh, mengganti aplikasi, dan restart sendiri tanpa buka GitHub di browser",
+  "downloadUrl": "https://github.com/gwkece01/PersLrys-Windows/releases/download/v4.3.9/PersLrys-Windows-v4.3.9.exe"
 }
