@@ -1,8 +1,8 @@
 {
-  "versionName": "4.3.7",
-  "versionCode": 437,
-  "tagName": "v4.3.7",
+  "versionName": "4.3.8",
+  "versionCode": 438,
+  "tagName": "v4.3.8",
   "releaseDate": "2026-12-01",
-  "description": "- Login Akun Google OAuth 2.0 resmi 1-klik via server Cloudflare PersLrys (membuka halaman resmi Google di browser tanpa ketik password di aplikasi)\n- Foto profil Google asli & status akun tersinkronisasi otomatis ke halaman Saya\n- Seluruh data akun terhubung langsung ke server Cloudflare pribadi PersLrys milik Elbemper",
-  "downloadUrl": "https://github.com/gwkece01/PersLrys-Windows/releases/download/v4.3.7/PersLrys-Windows-v4.3.7.exe"
+  "description": "- Perbaikan bug teks dan bug icon di halaman Dev (icon profil Dev Elbemper serta logo asli YouTube & TikTok)\n- Optimasi animasi pembuka aplikasi agar lebih halus dengan akselerasi GPU",
+  "downloadUrl": "https://github.com/gwkece01/PersLrys-Windows/releases/download/v4.3.8/PersLrys-Windows-v4.3.8.exe"
 }

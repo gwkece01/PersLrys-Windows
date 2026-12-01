@@ -3,9 +3,9 @@
 Aplikasi musik & lirik tersinkronisasi **PersLrys** resmi versi **Windows Desktop Native** (Landscape Edition) oleh **Elbemper**.
 
 ## Unduh Versi Terbaru
-Unduh file `.exe` standalone terbaru langsung dari halaman **[GitHub Releases](https://github.com/gwkece01/PersLrys-Windows/releases/latest)** — cukup klik ganda `PersLrys-Windows-v4.3.7.exe` tanpa perlu instalasi rumit.
+Unduh file `.exe` standalone terbaru langsung dari halaman **[GitHub Releases](https://github.com/gwkece01/PersLrys-Windows/releases/latest)** — cukup klik ganda `PersLrys-Windows-v4.3.8.exe` tanpa perlu instalasi rumit.
 
-## Fitur Utama (v4.3.7)
+## Fitur Utama (v4.3.8)
 - **Login Akun Google OAuth 2.0 via Cloudflare** — Masuk aman 1-klik melalui halaman resmi Google langsung di browser tanpa mengetik password di aplikasi, lengkap dengan foto profil Google asli.
 - **Aplikasi Windows Native Desktop (WebView2)** — Jendela gelap native Windows 10/11 tanpa tampilan browser dan tanpa pop-up Translate.
 - **Mode Fullscreen Penuh (Tanpa Taskbar Windows)** — Tekan `F11` atau tombol Fullscreen di downbar untuk layar penuh murni tanpa menampilkan taskbar Windows.
