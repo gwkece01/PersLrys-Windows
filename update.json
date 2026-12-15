@@ -1,8 +1,8 @@
 {
-  "versionName": "4.9.3",
-  "versionCode": 493,
-  "tagName": "v4.9.3",
+  "versionName": "4.9.4",
+  "versionCode": 494,
+  "tagName": "v4.9.4",
   "releaseDate": "2026-12-16",
-  "description": "- Permintaan lagu (Minta Lagu) dari PersLrys Windows kini langsung terkirim secara real-time ke menu Permintaan Host Android\n- Host kini dapat memilih & langsung memutar lagu mana pun di antrean ruang (menu Berikutnya) tanpa harus menunggu giliran, sementara pemutaran otomatis tetap berjalan\n- Saat ruang Dengar Bersama dinonaktifkan (Tutup Ruang), pemutaran musik di kartu pemutar otomatis berhenti seketika",
-  "downloadUrl": "https://github.com/gwkece01/PersLrys-Windows/releases/download/v4.9.3/PersLrys-Windows-v4.9.3.exe"
+  "description": "- Sinkronisasi penuh saat masuk ruang Android dari Windows: lagu yang sedang diputar dan seluruh daftar antrean (Berikutnya) dari Host Android kini langsung tampil dan otomatis ikut diputar\n- Perbaikan pengiriman Minta Lagu ke Host Android agar lebih tahan error dan menampilkan status jelas",
+  "downloadUrl": "https://github.com/gwkece01/PersLrys-Windows/releases/download/v4.9.4/PersLrys-Windows-v4.9.4.exe"
 }
