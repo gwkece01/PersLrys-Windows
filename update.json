@@ -1,8 +1,8 @@
 {
-  "versionName": "4.8.8",
-  "versionCode": 488,
-  "tagName": "v4.8.8",
+  "versionName": "4.8.9",
+  "versionCode": 489,
+  "tagName": "v4.8.9",
   "releaseDate": "2026-12-16",
-  "description": "- Redesain total UI Windows selaras dengan PersLrys Android terbaru: 3 tema resmi (Emerald, Gelap, Terang) lengkap dengan sinkronisasi warna titlebar native Windows\n- Perbaikan total fitur Auto-Update In-Place: saat mengunduh pembaruan di aplikasi, file .exe versi lama otomatis dihapus dan diganti langsung ke versi baru lalu restart otomatis tanpa menyisakan dua file .exe\n- Fitur baru lengkap: Dengar Bersama (Ruang + Obrolan Umum dengan balas pesan & hapus untuk semua), Folder Playlist di Pustaka, Profil User (ubah foto, nama, @username, 5 lagu teratas), Pencarian terpadu dengan rekomendasi lagu, Panel Sampul/Lirik/Chord, Ekualiser 5-Band, Studio Poster (kartu lagu bebas geser), serta menu Performa & Pengaturan baru",
-  "downloadUrl": "https://github.com/gwkece01/PersLrys-Windows/releases/download/v4.8.8/PersLrys-Windows-v4.8.8.exe"
+  "description": "- Redesain total hierarki visual desktop PersLrys Windows: sidebar minimalis dengan navigasi rapi tanpa tombol putih, panel bersekat halus, dan hilangkan judul ganda di topbar\n- Kartu album & Mix Lagu lebih modern dan minimalis tanpa bingkai berat, kategori chip bersih tanpa scrollbar mengganggu\n- Kontrol pemutar musik bawah lebih bersih dan terpusat dengan ikon vektor SVG monokrom di seluruh aplikasi (tanpa emoji)\n- Perbaikan penyimpanan tema (Emerald, Gelap, Terang), akun, folder playlist, dan pengaturan agar tersimpan permanen di PC saat aplikasi ditutup dan dibuka kembali",
+  "downloadUrl": "https://github.com/gwkece01/PersLrys-Windows/releases/download/v4.8.9/PersLrys-Windows-v4.8.9.exe"
 }
