@@ -1,8 +1,8 @@
 {
-  "versionName": "4.9.1",
-  "versionCode": 491,
-  "tagName": "v4.9.1",
+  "versionName": "4.9.2",
+  "versionCode": 492,
+  "tagName": "v4.9.2",
   "releaseDate": "2026-12-16",
-  "description": "- Perbaikan bug cache WebView2 setelah auto-update: kini setelah memperbarui, tampilan & versi baru langsung muncul seketika tanpa tertahan di cache versi lama\n- Fitur baru Sinkron dengan PersLrys Android via QR Code, Chord di atas lirik, dan halaman Tentang PersLrys selaras Android",
-  "downloadUrl": "https://github.com/gwkece01/PersLrys-Windows/releases/download/v4.9.1/PersLrys-Windows-v4.9.1.exe"
+  "description": "- Tampilan sampul/profil otomatis (kolase 2x2 atau sampul album) di setiap kartu Folder Playlist pada Pustaka seperti versi Android\n- Fitur Tambah Lagu & Minta Lagu di dalam ruang Dengar Bersama kini memakai pencarian langsung di dalam ruang tanpa perlu menambahkan lagu ke playlist\n- Penggantian seluruh dialog bawaan browser (seperti Nonaktifkan Ruang, Buat/Hapus Folder) dengan modal kustom elegan sesuai tema PersLrys\n- Sinkronisasi instan perubahan @username ke seluruh pesan obrolan sebelumnya & ruang aktif secara real-time",
+  "downloadUrl": "https://github.com/gwkece01/PersLrys-Windows/releases/download/v4.9.2/PersLrys-Windows-v4.9.2.exe"
 }
