@@ -1,8 +1,8 @@
 {
-  "versionName": "4.8.9",
-  "versionCode": 489,
-  "tagName": "v4.8.9",
+  "versionName": "4.9.0",
+  "versionCode": 490,
+  "tagName": "v4.9.0",
   "releaseDate": "2026-12-16",
-  "description": "- Redesain total hierarki visual desktop PersLrys Windows: sidebar minimalis dengan navigasi rapi tanpa tombol putih, panel bersekat halus, dan hilangkan judul ganda di topbar\n- Kartu album & Mix Lagu lebih modern dan minimalis tanpa bingkai berat, kategori chip bersih tanpa scrollbar mengganggu\n- Kontrol pemutar musik bawah lebih bersih dan terpusat dengan ikon vektor SVG monokrom di seluruh aplikasi (tanpa emoji)\n- Perbaikan penyimpanan tema (Emerald, Gelap, Terang), akun, folder playlist, dan pengaturan agar tersimpan permanen di PC saat aplikasi ditutup dan dibuka kembali",
-  "downloadUrl": "https://github.com/gwkece01/PersLrys-Windows/releases/download/v4.8.9/PersLrys-Windows-v4.8.9.exe"
+  "description": "- Fitur baru Sinkron dengan PersLrys Android via QR Code: pindai QR dari HP Android untuk memindahkan seluruh folder playlist & lagu disukai langsung ke PersLrys Windows\n- Tampilan Chord kini tampil langsung di atas setiap baris lirik lengkap dengan label bagian (Bait, Reff, Bridge), transpose, dan sinkronisasi baris aktif seperti versi Android\n- Halaman Tentang PersLrys diselaraskan dengan versi Android (identitas versi, tombol periksa & pasang pembaruan otomatis, notifikasi pembaruan, serta profil developer Elbemper)\n- Penghapusan Studio Poster & kartu sinkron YT lama agar antarmuka Windows lebih fokus dan rapi",
+  "downloadUrl": "https://github.com/gwkece01/PersLrys-Windows/releases/download/v4.9.0/PersLrys-Windows-v4.9.0.exe"
 }
