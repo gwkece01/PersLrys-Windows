@@ -1,8 +1,8 @@
 {
-  "versionName": "4.9.4",
-  "versionCode": 494,
-  "tagName": "v4.9.4",
+  "versionName": "4.9.5",
+  "versionCode": 495,
+  "tagName": "v4.9.5",
   "releaseDate": "2026-12-16",
-  "description": "- Sinkronisasi penuh saat masuk ruang Android dari Windows: lagu yang sedang diputar dan seluruh daftar antrean (Berikutnya) dari Host Android kini langsung tampil dan otomatis ikut diputar\n- Perbaikan pengiriman Minta Lagu ke Host Android agar lebih tahan error dan menampilkan status jelas",
-  "downloadUrl": "https://github.com/gwkece01/PersLrys-Windows/releases/download/v4.9.4/PersLrys-Windows-v4.9.4.exe"
+  "description": "- Sinkronisasi Dengar Bersama real-time dua arah (WebSocket) antara PersLrys Windows dan Android: otomatis memutar lagu di detik yang sama tanpa delay, perpindahan lagu & lompat antrean oleh Host langsung sinkron seketika ke semua pendengar\n- Menu Permintaan Lagu khusus Host di PersLrys Windows lengkap dengan badge notifikasi real-time serta tombol Terima/Tolak yang langsung menyisipkan lagu ke antrean berikutnya\n- Perbaikan ketahanan ruang (ruang tetap aktif hingga durasi berakhir atau dinonaktifkan Host + auto-reconnect WebSocket)\n- Perbaikan antrean ruang: menambahkan 1 lagu kini hanya memasukkan tepat 1 lagu tanpa membanjiri antrean dengan Auto-Radio",
+  "downloadUrl": "https://github.com/gwkece01/PersLrys-Windows/releases/download/v4.9.5/PersLrys-Windows-v4.9.5.exe"
 }
