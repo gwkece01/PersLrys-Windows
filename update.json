@@ -1,8 +1,8 @@
 {
-  "versionName": "4.3.9",
-  "versionCode": 439,
-  "tagName": "v4.3.9",
-  "releaseDate": "2026-12-02",
-  "description": "- Perbaikan total musik Windows: sekarang streaming audio durasi penuh dari YouTube Music (bukan lagi pratinjau 30 detik) dengan dukungan lompat durasi (seek) instan\n- Katalog musik Windows diperluas drastis seperti versi Android: multi-kategori (Mix Lagu, Populer di Indonesia, Top Global & Barat, Galau & Akustik, Santai & R&B Chill), 10 Filter Mood/Genre, pencarian jutaan lagu YouTube Music, dan antrean Auto-Radio otomatis\n- Fitur Auto-Update langsung di dalam aplikasi: mulai v4.3.9 ke atas, pembaruan cukup 1 klik dengan progress bar langsung di software — otomatis mengunduh, mengganti aplikasi, dan restart sendiri tanpa buka GitHub di browser",
-  "downloadUrl": "https://github.com/gwkece01/PersLrys-Windows/releases/download/v4.3.9/PersLrys-Windows-v4.3.9.exe"
+  "versionName": "4.8.8",
+  "versionCode": 488,
+  "tagName": "v4.8.8",
+  "releaseDate": "2026-12-16",
+  "description": "- Redesain total UI Windows selaras dengan PersLrys Android terbaru: 3 tema resmi (Emerald, Gelap, Terang) lengkap dengan sinkronisasi warna titlebar native Windows\n- Perbaikan total fitur Auto-Update In-Place: saat mengunduh pembaruan di aplikasi, file .exe versi lama otomatis dihapus dan diganti langsung ke versi baru lalu restart otomatis tanpa menyisakan dua file .exe\n- Fitur baru lengkap: Dengar Bersama (Ruang + Obrolan Umum dengan balas pesan & hapus untuk semua), Folder Playlist di Pustaka, Profil User (ubah foto, nama, @username, 5 lagu teratas), Pencarian terpadu dengan rekomendasi lagu, Panel Sampul/Lirik/Chord, Ekualiser 5-Band, Studio Poster (kartu lagu bebas geser), serta menu Performa & Pengaturan baru",
+  "downloadUrl": "https://github.com/gwkece01/PersLrys-Windows/releases/download/v4.8.8/PersLrys-Windows-v4.8.8.exe"
 }
